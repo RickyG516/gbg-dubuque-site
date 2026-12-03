@@ -303,3 +303,15 @@ footer .legal{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--li
 .post-meta{display:block;font-size:.78rem;color:var(--mute);margin-top:.9rem;letter-spacing:.04em}
 .postlist .mini p{color:#b0aba2}
 @media(max-width:860px){.postlist{grid-template-columns:1fr!important}}
+
+/* Featured: three cards (junk removal joined 2026-12-03) */
+.two.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.two.three{grid-template-columns:1fr}}
+.card.c3::before{background:radial-gradient(60% 50% at 85% 10%,rgba(227,107,30,.22),transparent 70%),linear-gradient(180deg,#100e0d,#060606)}
+.card .haul{position:absolute;right:26px;top:26px;width:62px;height:56px;z-index:-1;pointer-events:none}
+.card .haul i{position:absolute;width:18px;height:18px;border-radius:3px;background:var(--accent);opacity:0;animation:haul 5s ease-in-out infinite}
+.card .haul i:nth-child(1){left:0;bottom:0}
+.card .haul i:nth-child(2){left:22px;bottom:0;animation-delay:.3s}
+.card .haul i:nth-child(3){left:11px;bottom:22px;animation-delay:.6s}
+@keyframes haul{0%,12%{transform:translateY(-34px);opacity:0}28%,68%{transform:none;opacity:.85}86%,100%{transform:translateX(64px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.card .haul i{animation:none;opacity:.85}}
